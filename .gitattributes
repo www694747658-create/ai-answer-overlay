@@ -1,6 +1,6 @@
 * text=auto
 
-# Windows batch files must keep CRLF when downloaded from GitHub.
+# Windows 批处理文件从 GitHub 下载时必须保留 CRLF 换行。
 *.bat -text
 
 *.png binary

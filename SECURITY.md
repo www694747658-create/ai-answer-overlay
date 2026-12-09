@@ -1,8 +1,8 @@
-# Security & Privacy
+# 安全与隐私
 
-This project is designed to keep user data local.
+本项目尽量让用户数据留在本机。
 
-## Never commit these files
+## 不要提交这些文件
 
 ```text
 config.json
@@ -12,23 +12,18 @@ runtime/
 .venv/
 ```
 
-`config.json` contains your DeepSeek API key. It is listed in `.gitignore`.
+`config.json` 保存你的 DeepSeek 接口密钥，已列入 `.gitignore`。
 
-## What leaves the machine
+## 哪些数据会离开本机
 
-Only the OCR text of the captured screen is sent to the configured API endpoint
-(default: `https://api.deepseek.com`). Screenshots are not uploaded.
+只有截屏后识别出的文字会发送到你配置的接口地址（默认是 `https://api.deepseek.com`）。截图本身不会上传。
 
-## Reporting a problem
+## 报告问题
 
-Please open a GitHub issue without including API keys, screenshots of private
-accounts, or other personal information. Revoke any key that may have been
-exposed in the DeepSeek console immediately.
+请直接在 GitHub 提交问题反馈。不要在问题中附带接口密钥、私人账号截图或其他个人信息。如果密钥可能已经泄露，请立即到 DeepSeek 控制台吊销并重新创建。
 
-## API key handling
+## 密钥处理
 
-- The key is stored in plain text in the local `config.json` so the app can run
-  without a separate credential manager.
-- The app does not log the key.
-- The key is only sent in the `Authorization` header to the configured API base
-  URL.
+- 密钥以明文保存在本机 `config.json` 中，这样程序不需要额外的凭据管理组件；
+- 程序不会把密钥写进日志；
+- 密钥只会放在请求头中，发送到你配置的接口地址。
