@@ -1,0 +1,8 @@
+* text=auto
+
+# Windows batch files must keep CRLF when downloaded from GitHub.
+*.bat -text
+
+*.png binary
+*.ico binary
+*.zip binary

@@ -1,0 +1,14 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "hotkey": "F8",
+  "capture_scope": "monitor",
+  "opacity": 1.0,
+  "window": {
+    "width": 430,
+    "height": 620,
+    "x": null,
+    "y": null
+  }
+}
